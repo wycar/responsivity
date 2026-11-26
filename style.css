@@ -24,3 +24,28 @@ html{
         grid-template-columns: 1fr;
     }
 }
+
+header{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    nav{
+        ul{
+            margin: 0px;
+            gap: 15px;
+            display: flex;
+            list-style: none;
+            a{
+                font-size: 20px;
+                text-decoration: none;
+                color: black;
+                transition: color 1 ease;
+            }
+            a:hover{
+                color: darkcyan;
+                cursor:progress;
+            }
+        }
+    }
+}
